@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ishfaq171-product-listing-web-research-specialist.netlify.app/sitemap.xml
